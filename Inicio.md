@@ -6,13 +6,13 @@ Si es tu primera vez pirateando y te da miedo contagiarte algún bicho, te recom
 
 Habiendo dicho eso, no voy a engañar a nadie, ni mentir. Piratear cualquier tipo de contenido no es 100% seguro. Pegándote a esta guía te asegurás estar 99.99999999999% contra virus y bacterias (estadística inventada). Pero como cualquier método anticonceptivo, puede fallar. Algún cracker, repacker, o sitio puede infectar alguna descarga de manera (no) intencional. Después de todo, lo único que los detiene de infectar sistemas es su honor y reputación.
 
-Si te interesa saber mas cómo funciona lo que estás haciendo, vas a ver ciertos términos con links. Hacer click en esos links te va a llevar a un glosiario con la definición de la palabra.
+Si te interesa saber mas cómo funciona lo que estás haciendo, vas a ver ciertos términos con links. Hacer click en esos links te va a llevar a un [glosiario](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#glosario) con la definición de la palabra.
 
 ## FAQs
 
 ### ¿Qué tipo de contenido puedo conseguir en esta guía?
 
-Al tiempo de escritura me voy a centrar en juegos, roms, series, películas, libros, software de gran calibre (como los productos Adobe), y algunas otras cosas de ese estilo. Para cosas como software también voy a hacer mención especial a alternativas FOSS.
+Al tiempo de escritura me voy a centrar en juegos, roms, series, películas, libros, software de gran calibre (como los productos Adobe), y algunas otras cosas de ese estilo. Para cosas como software también voy a hacer mención especial a alternativas [FOSS](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#foss-o-floss). Esta wiki no es solo de piratería, si no de cualquier tipo de media gratis.
 
 En el futuro, y mientras mas crezca esto, me gustaría incluir todo tipo de contenido como apks, cursos de internet pagos, software mas de nicho entre otras cosas.
 
@@ -25,6 +25,7 @@ Esto es, mayoritariamente, una mezcla de:
 - [r/FreeMediaHeckYeah](https://www.reddit.com/r/FreeMediaHeckYeah/)
 - [r/ROMS](https://www.reddit.com/r/ROMS/)
 - [r/genP](https://www.reddit.com/r/genP/)
+- [r/FOSS](https://www.reddit.com/r/foss/)
 - Años de piratería y cometer errores.
 - Esfuerzo comunitario para agregar, actualizar y mejorar la info.
 
