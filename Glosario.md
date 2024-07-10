@@ -9,15 +9,19 @@
 - [Blender](https://www.blender.org/)
 - [Krita](https://krita.org/es/)
 
-Link a [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto) para mas info.
+Link a [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto) para mas info e historia.
 
 ### Torrent (BitTorrent)
 
-Protocolo p2p (peer to peer, punto a punto) que permite y facilita el intercambio de información. No cuenta con un servidor que hostea los archivos, si no que depende de que la gente se comparta los archivos. De manera **muy** simplificada:
+Protocolo p2p (peer to peer, punto a punto) que permite y facilita el intercambio de información. No cuenta con un servidor que hostea los archivos, si no que depende de que la gente se comparta los archivos entre ellos. Explicado de manera **muy** simplificada:
 
-Los [leechers](https://github.com/MrKiwi24/PirateARG/wiki/#leecher) le piden a los [seeders](https://github.com/MrKiwi24/PirateARG/wiki/#seeder) archivos específicos para descargar. En consecuencia las computadoras se conectan directamente. Una vez que el leecher termina de descargar el archivo, y si se deja el [cliente torrent](https://github.com/MrKiwi24/PirateARG/wiki/#cliente-torrent) abierto, se transforma en seeder y comparte lo descargado a otros leechers.
+Los [leechers](https://github.com/MrKiwi24/PirateARG/wiki/#leecher) le piden a los [seeders](https://github.com/MrKiwi24/PirateARG/wiki/#seeder) archivos específicos para descargar. El [cliente torrent](https://github.com/MrKiwi24/PirateARG/wiki/#cliente-torrent) conecta a ese leecher con todos los seeders disponibles para descargar los archivos.
 
-Link a [Wikipedia](https://es.wikipedia.org/wiki/BitTorrent) para mas info
+Una vez que el leecher termina de descargar el archivo, y si se deja el cliente torrent abierto, se transforma en seeder y comparte lo descargado a otros leechers.
+
+Esto significa que una vez que terminas de descargar algo por torrent, por cortesía, quedate seedeando el archivo que descargaste para ayudar al pirata amigo que también lo quiera descargar en un futuro.
+
+Link a [Wikipedia](https://es.wikipedia.org/wiki/BitTorrent) para mas info e historia.
 
 
 ### Leecher
@@ -31,3 +35,9 @@ Persona que está compartiendo (subiendo) un archivo mediante el protocolo bitTo
 ### Cliente Torrent
 
 Un programa que se encarga de conectarse con otras PCs para la descarga y subida de archivos específicos. Se suele recomendar [qBitTorrent](https://www.qbittorrent.org/). **NO USAR µTorrent** [hace unos años venía con un bitcoin miner](https://www.genbeta.com/herramientas/el-ultimo-regalito-de-utorrent-que-tu-ordenador-mine-bitcoins-sin-que-te-des-cuenta).
+
+### Descarga Directa / Direct Download / DD
+
+A diferencia de los [torrents](https://github.com/MrKiwi24/PirateARG/wiki/Glosario/#torrent-bittorrent), las descargas directas dependen de un servidor. Por lo que no importan los leechers y los seeders, solo si el server que hostea el archivo que quieras descargar está activo, o no.
+
+Los archivos descargados por este método se suelen encontrar divididos en partes, por lo que un gestor de descargas como [JDownloader](https://jdownloader.org/es/download/index) se recomienda.
