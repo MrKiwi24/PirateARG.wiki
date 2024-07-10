@@ -16,7 +16,7 @@ A diferencia de los [torrents](https://github.com/MrKiwi24/PirateARG/wiki/Glosar
 Los archivos descargados por este método se suelen encontrar divididos en partes, por lo que un gestor de descargas como [JDownloader](https://jdownloader.org/es/download/index) se recomienda.
 Link a [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto) para mas info e historia.
 
-##Torrents
+## Torrents
 
 ### Torrent (protocolo BitTorrent)
 
