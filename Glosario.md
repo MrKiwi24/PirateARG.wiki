@@ -11,7 +11,9 @@
 
 Link a [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto) para mas info e historia.
 
-### Torrent (BitTorrent)
+##Torrents
+
+### Torrent (protocolo BitTorrent)
 
 Protocolo p2p (peer to peer, punto a punto) que permite y facilita el intercambio de información. No cuenta con un servidor que hostea los archivos, si no que depende de que la gente se comparta los archivos entre ellos. Explicado de manera **muy** simplificada:
 
