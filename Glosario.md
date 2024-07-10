@@ -22,7 +22,7 @@ Link a [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo
 
 Protocolo p2p (peer to peer, punto a punto) que permite y facilita el intercambio de información. No cuenta con un servidor que hostea los archivos, si no que depende de que la gente se comparta los archivos entre ellos. Explicado de manera **muy** simplificada:
 
-Los [leechers](https://github.com/MrKiwi24/PirateARG/wiki/#leecher) le piden a los [seeders](https://github.com/MrKiwi24/PirateARG/wiki/#seeder) archivos específicos para descargar. El [cliente torrent](https://github.com/MrKiwi24/PirateARG/wiki/#cliente-torrent) conecta a ese leecher con todos los seeders disponibles para descargar los archivos.
+Los [leechers](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#leecher) le piden a los [seeders](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#seeder) archivos específicos para descargar. El [cliente torrent](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#cliente-torrent) conecta a ese leecher con todos los seeders disponibles para descargar los archivos.
 
 Una vez que el leecher termina de descargar el archivo, y si se deja el cliente torrent abierto, se transforma en seeder y comparte lo descargado a otros leechers.
 
@@ -33,11 +33,11 @@ Link a [Wikipedia](https://es.wikipedia.org/wiki/BitTorrent) para mas info e his
 
 ### Leecher
 
-Persona que está descargando un archivo mediante el protocolo bitTorrent.
+Persona que está descargando un archivo mediante el protocolo bitTorrent. Obtiene los archivos directamente de los seeders. La velocidad de descarga depende de la cantidad de seeders que haya y su velocidad de subida.
 
 ### Seeder
 
-Persona que está compartiendo (subiendo) un archivo mediante el protocolo bitTorrent
+Persona que está compartiendo (subiendo) un archivo mediante el protocolo bitTorrent a uno, o varios, leechers. Ser un seeder usa tu velocidad de subida.
 
 ### Cliente Torrent
 
