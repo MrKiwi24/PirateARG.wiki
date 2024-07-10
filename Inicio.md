@@ -33,7 +33,7 @@ Esta guía no es mas que un recopilatorio glorificado y traducido de lo que ya e
 
 ### Consigo las cosas, pero no entiendo inglés. Soy de Boquita.
 
-La mayor cantidad de contenido que se consigue hoy en día (en especial para películas y series) es en inglés. Para conseguir contenido en latino, personalmente, sigo medio perdido; incluidos subtítulos de confianza y bien sincronizados. Eso no significa que no haya páginas confiables para conseguir animé, series, películas, juegos, etc doblados / traducidos al latino, pero casi siempre son descargas directas, casi nada de torrents. Los voy a intentar cubrir y conseguir fuentes confiables, pero necesito ayuda de la comunidad para depurar ese contenido y poder monitorearlo.
+La mayor cantidad de contenido que se consigue hoy en día (en especial para películas y series) es en inglés. Para conseguir contenido en latino, personalmente, sigo medio perdido; incluidos subtítulos de confianza y bien sincronizados. Eso no significa que no haya páginas confiables para conseguir animé, series, películas, juegos, etc doblados / traducidos al latino, pero casi siempre son [descargas directas](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#descarga-directa--direct-download--dd), casi nada de torrents. Los voy a intentar cubrir y conseguir fuentes confiables, pero necesito ayuda de la comunidad para depurar ese contenido y poder monitorearlo.
 
 Me gustaría, personalmente, en algún momento poder rippear y distribuir contenido en latino con buenos seeds.
 
