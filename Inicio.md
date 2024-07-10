@@ -48,7 +48,7 @@ El arte, las inspiraciones y las herramientas para crearlo nunca deberían ser b
 
 Hay mas razones por las cuales estoy haciendo este proyecto, pero son todas ideológicas y no da mencionarlas en un lugar como este.
 
-### Copadísimo esta idea. Quiero aportar al proyecto ¿cómo puedo hacer?
+### Copadísima esta idea. Quiero aportar al proyecto ¿cómo puedo hacer?
 
 Hay muchas maneras en las que podés aportar.
 
