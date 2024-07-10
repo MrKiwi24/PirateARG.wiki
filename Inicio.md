@@ -50,10 +50,8 @@ Hay mas razones por las cuales estoy haciendo este proyecto, pero son todas ideo
 
 ### Copadísimo esta idea. Quiero aportar al proyecto ¿cómo puedo hacer?
 
-Si sabés usar github, mandame un pull request.
+Hay muchas maneras en las que podés aportar.
 
-Si no querés / sabés hacer eso, mandame un DM por [reddit](https://www.reddit.com/user/MrKiwi24/).
-
-No aseguro que tu aporte se sume a la wiki, pero si lo hace, te doy crédito en la parte de créditos. (no implementado)
-
-Si no conocés alguna página / software para recomendar, pero igual querés ayudar, siempre estás libre de hacer una donación. (no implementado)
+- Si querés **brindar un sitio o fuente de confianza** o **información sobre alguna página que tenga bichos** me podés mandar un pull request para agregarlo en la parte de la wiki o abrir un issue acá mismo en github, o mandame un DM por [reddit](https://www.reddit.com/user/MrKiwi24/).
+- Si querés ayudar / corregir algo en la redacción, de nuevo, un pull request, o un issue por acá es suficiente. Si no, un dm por reddit también.
+- Si estás medio perdido en ambos aspectos, siempre podés hacer una donación. (no implementado)
