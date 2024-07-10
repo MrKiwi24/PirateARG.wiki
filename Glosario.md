@@ -9,6 +9,11 @@
 - [Blender](https://www.blender.org/)
 - [Krita](https://krita.org/es/)
 
+### Descarga Directa / Direct Download / DD
+
+A diferencia de los [torrents](https://github.com/MrKiwi24/PirateARG/wiki/Glosario/#torrent-bittorrent), las descargas directas dependen de un servidor. Por lo que no importan los leechers y los seeders, solo si el server que hostea el archivo que quieras descargar está activo, o no.
+
+Los archivos descargados por este método se suelen encontrar divididos en partes, por lo que un gestor de descargas como [JDownloader](https://jdownloader.org/es/download/index) se recomienda.
 Link a [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto) para mas info e historia.
 
 ##Torrents
@@ -37,9 +42,3 @@ Persona que está compartiendo (subiendo) un archivo mediante el protocolo bitTo
 ### Cliente Torrent
 
 Un programa que se encarga de conectarse con otras PCs para la descarga y subida de archivos específicos. Se suele recomendar [qBitTorrent](https://www.qbittorrent.org/). **NO USAR µTorrent** [hace unos años venía con un bitcoin miner](https://www.genbeta.com/herramientas/el-ultimo-regalito-de-utorrent-que-tu-ordenador-mine-bitcoins-sin-que-te-des-cuenta).
-
-### Descarga Directa / Direct Download / DD
-
-A diferencia de los [torrents](https://github.com/MrKiwi24/PirateARG/wiki/Glosario/#torrent-bittorrent), las descargas directas dependen de un servidor. Por lo que no importan los leechers y los seeders, solo si el server que hostea el archivo que quieras descargar está activo, o no.
-
-Los archivos descargados por este método se suelen encontrar divididos en partes, por lo que un gestor de descargas como [JDownloader](https://jdownloader.org/es/download/index) se recomienda.
