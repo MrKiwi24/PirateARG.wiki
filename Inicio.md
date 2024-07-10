@@ -47,3 +47,11 @@ Mientras mas gente tenga acceso a una herramienta, obra de arte, material inspir
 El arte, las inspiraciones y las herramientas para crearlo nunca deberían ser barreras para la creatividad y miradas frescas.
 
 Hay mas razones por las cuales estoy haciendo este proyecto, pero son todas ideológicas y no da mencionarlas en un lugar como este.
+
+### Copadísimo esta idea. Tengo algunas alternativas / páginas confiables, ¿cómo te las puedo mandar?
+
+Si sabés usar github, mandame un pull request.
+
+Si no querés / sabés hacer eso, mandame un DM por [reddit](https://www.reddit.com/user/MrKiwi24/).
+
+No aseguro que tu aporte se sume a la wiki, pero si lo hace, te doy crédito en la parte de créditos.
