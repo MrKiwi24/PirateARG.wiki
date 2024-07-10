@@ -11,7 +11,7 @@
 
 ### Descarga Directa / Direct Download / DD
 
-A diferencia de los [torrents](https://github.com/MrKiwi24/PirateARG/wiki/Glosario/#torrent-bittorrent), las descargas directas dependen de un servidor. Por lo que no importan los leechers y los seeders, solo si el server que hostea el archivo que quieras descargar está activo, o no.
+A diferencia de los [torrents](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#torrent-protocolo-bittorrent), las descargas directas dependen de un servidor. Por lo que no importan los leechers y los seeders, solo si el server que hostea el archivo que quieras descargar está activo, o no.
 
 Los archivos descargados por este método se suelen encontrar divididos en partes, por lo que un gestor de descargas como [JDownloader](https://jdownloader.org/es/download/index) se recomienda.
 Link a [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto) para mas info e historia.
