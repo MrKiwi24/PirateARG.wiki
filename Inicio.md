@@ -54,4 +54,6 @@ Si sabés usar github, mandame un pull request.
 
 Si no querés / sabés hacer eso, mandame un DM por [reddit](https://www.reddit.com/user/MrKiwi24/).
 
-No aseguro que tu aporte se sume a la wiki, pero si lo hace, te doy crédito en la parte de créditos.
+No aseguro que tu aporte se sume a la wiki, pero si lo hace, te doy crédito en la parte de créditos. (no implementado)
+
+Si no conocés alguna página / software para recomendar, pero igual querés ayudar, siempre estás libre de hacer una donación. (no implementado)
