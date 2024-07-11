@@ -14,6 +14,42 @@ A diferencia de los [torrents](https://github.com/MrKiwi24/PirateARG/wiki/Glosar
 Los archivos descargados por este método se suelen encontrar divididos en partes, por lo que un gestor de descargas como [JDownloader](https://jdownloader.org/es/download/index) se recomienda.
 Link a [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto) para mas info e historia.
 
+# Terminología de navegadores (web browsers)
+
+## Chromium
+
+Chromium es un navegador web [FOSS](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#foss-o-floss) muy popular. Es la base de navegadores modernos como:
+
+- Chromium
+- Google Chrome
+- Opera
+- Opera GX
+- Brave
+- Microsoft Edge
+
+Que un navegador esté basado en Chromium no es algo inherentemente malo, pero las empresas que usan Chromium como base aprovechan su libertad para llenarlo de cosas que afectan al consumidor, como [Google detectando adblockers y no dejar a usuarios usar Youtube](https://www.genbeta.com/actualidad/youtube-limita-ver-videos-a-que-tengan-adblock-e-internet-estalla-esto-que-aparece-bloqueas-anuncios).
+
+Link de [Wikipedia](https://es.wikipedia.org/wiki/Chromium_(navegador)) para mas info e historia
+
+## Ads
+
+Publicidades en páginas web.
+
+## Pop Up ads
+
+Publicidades mayormente engañosas que buscan sacarte provecho. Se abren en pestañas o ventanas diferentes y suelen ser "Ganaste un sorteo" o "Su PC ha sido infectado con un virus. Llame a ". **NO SON REALES**
+
+## Redirects
+
+Imágenes, gifs, o links potencialmente maliciosos que te redirigen a una página externa. Suelen ser imágenes de botones de descarga, o algún botón medio escondido.
+
+## Adblockers
+
+Los adblockers son extensiones de navegador que buscan bloquear ads, pop ups y redirects. La mas confiable es uBlock Origin.
+
+Google busca inutilizar adblockers con el manifest v3. Para explicarlo de manera simple, modifica qué tipo de información pueden obtener las extensiones, por lo que los adblockers no podrían obtener qué es y no es un ad.
+
+
 # Terminología de Torrents
 
 ## Torrent (protocolo BitTorrent)
