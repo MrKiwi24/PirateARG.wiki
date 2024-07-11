@@ -1,24 +1,22 @@
-# Glosario
+# Terminología General
 
-## General
-
-### FOSS o FLOSS
+## FOSS o FLOSS
 **Free (Libre) Open Source Software** - Software Libre (no solo grátis) de Código Abierto. FOSS son programas, apps, o cualquier tipo de ejecutable que tiene como propósito ser de código abierto y con una licencia que permite a cualquier persona modificar, y usar el software libremente. Ejemplos populares:
 
 - [Godot](https://godotengine.org/)
 - [Blender](https://www.blender.org/)
 - [Krita](https://krita.org/es/)
 
-### Descarga Directa / Direct Download / DD
+## Descarga Directa / Direct Download / DD
 
 A diferencia de los [torrents](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#torrent-protocolo-bittorrent), las descargas directas dependen de un servidor. Por lo que no importan los leechers y los seeders, solo si el server que hostea el archivo que quieras descargar está activo, o no.
 
 Los archivos descargados por este método se suelen encontrar divididos en partes, por lo que un gestor de descargas como [JDownloader](https://jdownloader.org/es/download/index) se recomienda.
 Link a [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto) para mas info e historia.
 
-## Torrents
+# Terminología de Torrents
 
-### Torrent (protocolo BitTorrent)
+## Torrent (protocolo BitTorrent)
 
 Protocolo p2p (peer to peer, punto a punto) que permite y facilita el intercambio de información. No cuenta con un servidor que hostea los archivos, si no que depende de que la gente se comparta los archivos entre ellos. Explicado de manera **muy** simplificada:
 
@@ -31,14 +29,14 @@ Esto significa que una vez que terminas de descargar algo por torrent, por corte
 Link a [Wikipedia](https://es.wikipedia.org/wiki/BitTorrent) para mas info e historia.
 
 
-### Leecher
+## Leecher
 
 Persona que está descargando un archivo mediante el protocolo bitTorrent. Obtiene los archivos directamente de los seeders. La velocidad de descarga depende de la cantidad de seeders que haya y su velocidad de subida.
 
-### Seeder
+## Seeder
 
 Persona que está compartiendo (subiendo) un archivo mediante el protocolo bitTorrent a uno, o varios, leechers. Ser un seeder usa tu velocidad de subida.
 
-### Cliente Torrent
+## Cliente Torrent
 
 Un programa que se encarga de conectarse con otras PCs para la descarga y subida de archivos específicos. Se suele recomendar [qBitTorrent](https://www.qbittorrent.org/). **NO USAR µTorrent** [hace unos años venía con un bitcoin miner](https://www.genbeta.com/herramientas/el-ultimo-regalito-de-utorrent-que-tu-ordenador-mine-bitcoins-sin-que-te-des-cuenta).
