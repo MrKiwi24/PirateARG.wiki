@@ -45,3 +45,4 @@ Hay muchas maneras en las que podés aportar.
 - Si querés **brindar un sitio o fuente de confianza** o **información sobre alguna página que tenga bichos** me podés mandar un pull request para agregarlo en la parte de la wiki o abrir un issue acá mismo en github, o mandame un DM por [reddit](https://www.reddit.com/user/MrKiwi24/).
 - Si querés ayudar / corregir algo en la redacción, de nuevo, un pull request, o un issue por acá es suficiente. Si no, un dm por reddit también.
 - Si estás medio perdido en ambos aspectos, siempre podés hacer una donación. (no implementado)
+- Si no podés colaborar de ninguna de las anteriores maneras, compartí esta guía con todos tus amigos para que todos estemos un poco mas seguros a la hora de descargar cosas.
