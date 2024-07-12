@@ -58,7 +58,7 @@ Protocolo p2p (peer to peer, punto a punto) que permite y facilita el intercambi
 
 Los [leechers](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#leecher) le piden a los [seeders](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#seeder) archivos específicos para descargar. El [cliente torrent](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#cliente-torrent) conecta a ese leecher con todos los seeders disponibles para descargar los archivos.
 
-Una vez que el leecher termina de descargar el archivo, y si se deja el cliente torrent abierto, se transforma en seeder y comparte lo descargado a otros leechers.
+Una vez que el leecher termina de descargar el archivo, y si se deja el cliente torrent abierto, se transforma en seeder y comparte lo descargado a otros leechers. Es decir que una vez que descargaste un juego, por ejemplo, solo al dejar tu cliente torrent abierto ¡vas a compartírselo a otra gente automáticamente!
 
 Esto significa que una vez que terminas de descargar algo por torrent, por cortesía, quedate seedeando el archivo que descargaste para ayudar al pirata amigo que también lo quiera descargar en un futuro.
 
