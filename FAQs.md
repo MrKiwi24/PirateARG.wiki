@@ -16,6 +16,7 @@ Esto es, mayoritariamente, una mezcla de:
 - [r/ROMS](https://www.reddit.com/r/ROMS/)
 - [r/genP](https://www.reddit.com/r/genP/)
 - [r/FOSS](https://www.reddit.com/r/foss/)
+- Recopilatorios de miembros de esas comunidades.
 - Años de piratería y cometer errores.
 - Esfuerzo comunitario para agregar, actualizar y mejorar la info.
 
