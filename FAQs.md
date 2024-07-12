@@ -2,7 +2,7 @@ Frequently Asked Questions
 
 # ¿Qué tipo de contenido puedo conseguir en esta guía?
 
-Al tiempo de escritura me voy a centrar en juegos, roms, series, películas, libros, software de gran calibre (como los productos Adobe), y algunas otras cosas de ese estilo. Para cosas como software también voy a hacer mención especial a alternativas [FOSS](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#foss-o-floss). Esta wiki no es solo de piratería, si no de cualquier tipo de media gratis.
+Al tiempo de escritura me voy a centrar en juegos, roms, series, películas, libros, software de gran calibre (como los productos Adobe), y algunas otras cosas de ese estilo. Para cosas como software también voy a hacer mención especial a alternativas [{FOSS}](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#foss-o-floss). Esta wiki no es solo de piratería, si no de cualquier tipo de media gratis.
 
 En el futuro, y mientras mas crezca esto, me gustaría incluir todo tipo de contenido como apks, cursos de internet pagos, software mas de nicho entre otras cosas.
 
@@ -24,9 +24,9 @@ Esta guía no es mas que un recopilatorio glorificado y traducido de lo que ya e
 
 # Consigo las cosas, pero no entiendo inglés. Soy de Boquita.
 
-La mayor cantidad de contenido que se consigue hoy en día (en especial para películas y series) es en inglés. Para conseguir contenido en latino, personalmente, sigo medio perdido; incluidos subtítulos de confianza y bien sincronizados. Eso no significa que no haya páginas confiables para conseguir animé, series, películas, juegos, etc doblados / traducidos al latino, pero casi siempre son [descargas directas](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#descarga-directa--direct-download--dd), casi nada de torrents. Los voy a intentar cubrir y conseguir fuentes confiables, pero necesito ayuda de la comunidad para depurar ese contenido y poder monitorearlo.
+La mayor cantidad de contenido que se consigue hoy en día (en especial para películas y series) es en inglés. Para conseguir contenido en latino, personalmente, sigo medio perdido; incluidos subtítulos de confianza y bien sincronizados. Eso no significa que no haya páginas confiables para conseguir animé, series, películas, juegos, etc doblados / traducidos al latino, pero casi siempre son [{descargas directas}](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#descarga-directa--direct-download--dd), casi nada de [{torrents}](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#torrent-protocolo-bittorrent). Los voy a intentar cubrir y conseguir fuentes confiables, pero necesito ayuda de la comunidad para depurar ese contenido y poder monitorearlo.
 
-Me gustaría, personalmente, en algún momento poder rippear y distribuir contenido en latino con buenos seeds.
+Me gustaría, en algún momento, poder rippear y distribuir contenido en latino con buenos seeds.
 
 
 # ¿Qué ganás vos con todo esto?
