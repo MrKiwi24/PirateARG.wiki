@@ -9,6 +9,8 @@ Por eso mismo la wiki cuenta con un [{glosario}](https://github.com/MrKiwi24/Pir
 > **LINKS ENCERRADOS ENTRE {CORCHETES} TE VAN A LLEVAR A LA DEFINICIÓN EN EL GLOSARIO O A OTRA SECCIÓN DE LA WIKI.**
 > 
 > **LINKS NORMALES TE VAN A LLEVAR A SITIOS EXTERNOS.**
+> 
+> **LOS NOMBRES DE LOS JUEGOS, EMPRESAS, CONSOLAS O CUALQUIER COSA CON COPYRIGHT QUE PUEDA LEVANTAR SOSPECHAS ESTÁN MAL TRADUCIDOS A PROPÓSITO.**
 
 Si te interesa la iniciativa y querés aportar o ayudar, te invito a leer la sección [{cómo puedo ayudar al proyecto}](https://github.com/MrKiwi24/PirateARG/wiki/FAQs#copad%C3%ADsima-esta-idea-quiero-aportar-al-proyecto-c%C3%B3mo-puedo-hacer) para obtener más información sobre cómo hacer. Dentro de esta misma sección también se encuentran métodos para sugerencias a la edición, redacción, o explicaciones.
 
