@@ -6,6 +6,7 @@ Esta wiki y el subreddit empezaron en mí cabeza como un simple recopilatorio de
 
 Por eso mismo la wiki cuenta con un [[{glosario}|Glosario]].
 
+>[!IMPORTANT]
 > **LINKS ENCERRADOS ENTRE {CORCHETES} TE VAN A LLEVAR A LA DEFINICIÓN EN EL GLOSARIO O A OTRA SECCIÓN DE LA WIKI.**
 > 
 > **LINKS NORMALES TE VAN A LLEVAR A SITIOS EXTERNOS.**
