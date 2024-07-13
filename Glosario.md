@@ -77,3 +77,33 @@ Persona que está compartiendo (subiendo) un archivo mediante el protocolo bitTo
 ## Cliente Torrent
 
 Un programa que se encarga de conectarse con otras PCs para la descarga y subida de archivos específicos. Se suele recomendar [qBitTorrent](https://www.qbittorrent.org/). **NO USAR µTorrent** [hace unos años venía con un bitcoin miner](https://www.genbeta.com/herramientas/el-ultimo-regalito-de-utorrent-que-tu-ordenador-mine-bitcoins-sin-que-te-des-cuenta).
+
+# Scene
+
+La "escena" (scene) se denomina a la gente involucrada en todo lo que es piratería y las noticias que los rodean.
+
+## DRM
+
+Los **D**igital **R**ights **M**anagement son código o software externo al programa que nos interesa cuyo fin es protegerlo de ser copiado y distribuido. Los DRMs pueden ser algo tan simple como un dll (brutamente dicho, un archivo de texto que contiene instrucciones para cierto software) como algo tan complicado como Denuevo.
+
+- Link a [Wikipedia](https://es.wikipedia.org/wiki/Gesti%C3%B3n_de_derechos_digitales) para mas info e historia.
+
+Denuevo se merece una mención especial por cómo funciona y lo que es. En sus últimas versiones es un software que se programa y se incorpora al juego de manera tan intrusiva que no se puede sacar ni desactivar por completo. Solo una persona es capaz de [[{crackearlo}|]] (EMPRESS).
+
+- Link a [Wikipedia](https://es.wikipedia.org/wiki/Denuvo) para mas info e historia de Denuevo.
+
+## Crackers
+
+Los crackers son personas que se dedican a romper y/o a bypassear el [[{DRM}]] para facilitar la distribución de media. Son los creadores y autores de los [[{cracks}]] necesarios para poder usar media protegida.
+
+## Crack
+
+Pieza de software cuyo fin es inutilizar el [[{DRM}]].
+
+## Repackers
+
+Los repackers son personas que se dedican a armar paquetes, llamados "repacks" que contienen lo que se quiere piratear + el [[{crack}]] para que el usuario final lo pueda usar de la manera mas sencilla posible.
+
+El repack además de estar todo armado también puede estar MUY comprimido. Esto logra que personas con baja velocidad de internet estén menos tiempo descargando. A cambio, los tiempos de instalación son mucho mas largos por la descompresión necesaria.
+
+Hay repackers que NO comprimen. Esto logra el efecto contrario. Archivos de descarga muy grandes, pero velocidad de instalación rápidos. Si tenés un internet rápido (100Mbps o más) estas opciones te suelen convenir mas que las comprimidas.
