@@ -21,3 +21,5 @@ Los [{FAQs}](https://github.com/MrKiwi24/PirateARG/wiki/FAQs) (Frequently asked 
 Si es tu primera vez pirateando y: te da miedo contagiarte algún bicho o meter la pata, te recomiendo que leas **todo** con atención. Si **después** de leer algo te quedan dudas, tranqui, siempre podés preguntar en el sub y la gente te va a dar una mano.
 
 Habiendo dicho eso, no voy a engañar a nadie, ni mentir. Piratear cualquier tipo de contenido no es 100% seguro. Pegándote a esta guía te asegurás estar 99.99999999999% contra virus y bacterias (estadística inventada). Pero como cualquier método anticonceptivo, puede fallar. Algún cracker, repacker, o sitio puede infectar alguna descarga de manera (no) intencional. Después de todo, lo único que los detiene de infectar sistemas es su honor y reputación.
+
+La prevención de infecciones va a ser algo que esta guía también te va a enseñar en la parte de [{Seguridad}](https://github.com/MrKiwi24/PirateARG/wiki/01.-C%C3%B3mo-evitar-y-tratar-infecciones.#seguridad-empezar-a-aprender-a-usar-una-espada-en-mitad-de-un-combate-real-no-es-la-mejor-idea).
