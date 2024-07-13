@@ -11,7 +11,7 @@ Link a [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo
 
 ## Descarga Directa / Direct Download / DD
 
-A diferencia de los [{torrents}](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#torrent-protocolo-bittorrent), las descargas directas dependen de un servidor. Por lo que no importan los leechers y los seeders, solo si el server que hostea el archivo que quieras descargar está activo, o no.
+A diferencia de los [[{torrents}|Glosario#torrent-protocolo-bittorrent]], las descargas directas dependen de un servidor. Por lo que no importan los leechers y los seeders, solo si el server que hostea el archivo que quieras descargar está activo, o no.
 
 Los archivos descargados por este método se suelen encontrar divididos en partes, por lo que un gestor de descargas como [JDownloader](https://jdownloader.org/es/download/index) se recomienda.
 
@@ -19,7 +19,7 @@ Los archivos descargados por este método se suelen encontrar divididos en parte
 
 ## Chromium
 
-Chromium es un navegador web [{FOSS}](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#foss-o-floss) muy popular. Es la base de navegadores modernos como:
+Chromium es un navegador web [[{FOSS}|Glosario#foss-o-floss]] muy popular. Es la base de navegadores modernos como:
 
 - Chromium
 - Google Chrome
@@ -57,11 +57,11 @@ Google busca inutilizar adblockers con el manifest v3. Para explicarlo de manera
 
 Protocolo p2p (peer to peer, punto a punto) que permite y facilita el intercambio de información. No cuenta con un servidor que hostea los archivos, si no que depende de que la gente se comparta los archivos entre ellos. Explicado de manera **muy** simplificada:
 
-Los [{leechers}](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#leecher) le piden a los [{seeders}](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#seeder) archivos específicos para descargar. El [{cliente torrent}](https://github.com/MrKiwi24/PirateARG/wiki/Glosario#cliente-torrent) conecta a ese leecher con todos los seeders disponibles para descargar los archivos.
+Los [[{leechers]|Glosario#leecher]] le piden a los [[{seeders}|Glosario#seeder]] archivos específicos para descargar. El [[{cliente torrent}|Glosario#cliente-torrent]] conecta a ese leecher con todos los seeders disponibles para descargar los archivos.
 
 Una vez que el leecher termina de descargar el archivo, y si se deja el cliente torrent abierto, se transforma en seeder y comparte lo descargado a otros leechers. Es decir que una vez que descargaste un juego, por ejemplo, solo al dejar tu cliente torrent abierto ¡vas a compartírselo a otra gente automáticamente!
 
-Esto significa que una vez que terminas de descargar algo por torrent, por cortesía, quedate seedeando el archivo que descargaste para ayudar al pirata amigo que también lo quiera descargar en un futuro.
+Así que, una vez terminada la descarga de un torrent, por cortesía, quedate seedeando el archivo que obtuviste para ayudar al pirata amigo que también lo quiera descargar en un futuro.
 
 Link a [Wikipedia](https://es.wikipedia.org/wiki/BitTorrent) para mas info e historia.
 
