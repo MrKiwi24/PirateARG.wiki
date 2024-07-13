@@ -88,17 +88,19 @@ Los **D**igital **R**ights **M**anagement son código o software externo al prog
 
 - Link a [Wikipedia](https://es.wikipedia.org/wiki/Gesti%C3%B3n_de_derechos_digitales) para mas info e historia.
 
-Denuevo se merece una mención especial por cómo funciona y lo que es. En sus últimas versiones es un software que se programa y se incorpora al juego de manera tan intrusiva que no se puede sacar ni desactivar por completo. Solo una persona es capaz de [[{crackearlo}|]] (EMPRESS).
+Denuevo se merece una mención especial por cómo funciona y lo que es. En sus últimas versiones es un software que se programa y se incorpora al juego de manera tan intrusiva que no se puede sacar ni desactivar por completo. Solo una persona es capaz de [[{crackearlo}|Glosario#crackers]] (EMPRESS).
 
 - Link a [Wikipedia](https://es.wikipedia.org/wiki/Denuvo) para mas info e historia de Denuevo.
 
 ## Crackers
 
-Los crackers son personas que se dedican a romper y/o a bypassear el [[{DRM}]] para facilitar la distribución de media. Son los creadores y autores de los [[{cracks}]] necesarios para poder usar media protegida.
+Los crackers son personas que se dedican a romper y/o a bypassear el [[{DRM}|Glosario#drm]] para facilitar la distribución de media. Son los creadores y autores de los [[{cracks}|Glosario#crack]] necesarios para poder usar media protegida.
 
 ## Crack
 
-Pieza de software cuyo fin es inutilizar el [[{DRM}]].
+Pieza de software cuyo fin es inutilizar el [[{DRM}|Glosario#drm]].
+
+Si un software está crackeado significa que es posible de utilizar de manera pirata.
 
 ## Repackers
 
