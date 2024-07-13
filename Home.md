@@ -7,11 +7,9 @@ Esta wiki y el subreddit empezaron en mí cabeza como un simple recopilatorio de
 Por eso mismo la wiki cuenta con un [[{glosario}|Glosario]].
 
 >[!IMPORTANT]
-> **LINKS ENCERRADOS ENTRE {CORCHETES} TE VAN A LLEVAR A LA DEFINICIÓN EN EL GLOSARIO O A OTRA SECCIÓN DE LA WIKI.**
+> **Los links encerrados entre {corchetes} te van a llevar a otra sección de la wiki. Los links normales son links externos.**
 > 
-> **LINKS NORMALES TE VAN A LLEVAR A SITIOS EXTERNOS.**
-> 
-> **LOS NOMBRES DE LOS JUEGOS, EMPRESAS, CONSOLAS O CUALQUIER COSA CON COPYRIGHT QUE PUEDA LEVANTAR SOSPECHAS ESTÁN MAL TRADUCIDOS A PROPÓSITO.**
+> **Los nombres de los juegos, empresas, productos, y cualquier cosa con posible Copyright están mal escritos a propósito.**
 
 Si te interesa la iniciativa y querés aportar o ayudar, te invito a leer la sección [[{cómo aportar al proyecto}|FAQs#copadísima-esta-idea-quiero-aportar-al-proyecto-cómo-puedo-hacer]] para obtener más información sobre cómo hacer. Dentro de esta misma sección también se encuentran métodos para sugerencias a la edición, redacción, o explicaciones.
 
