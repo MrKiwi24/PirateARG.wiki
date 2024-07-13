@@ -104,7 +104,7 @@ Si un software está crackeado significa que es posible de utilizar de manera pi
 
 ## Repackers
 
-Los repackers son personas que se dedican a armar paquetes, llamados "repacks" que contienen lo que se quiere piratear + el [[{crack}|Glosario#crack]] para que el usuario final lo pueda usar de la manera mas sencilla posible.
+Los repackers son personas que se dedican a armar paquetes, llamados "repacks", que contienen lo que se quiere piratear + el [[{crack}|Glosario#crack]] para que el usuario final lo pueda usar de la manera mas sencilla posible.
 
 El repack además de estar todo armado también puede estar MUY comprimido. Esto logra que personas con baja velocidad de internet estén menos tiempo descargando. A cambio, los tiempos de instalación son mucho mas largos por la descompresión necesaria.
 
