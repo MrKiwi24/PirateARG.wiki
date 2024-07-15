@@ -73,7 +73,7 @@ Un archivo torrent contiene la información necesaria para descargar archivos po
 
 Es lo mismo que un [[{archivo torrent}|Glosario#torrent-archivo]] pero en forma de link. En vez de descargar un archivo.torrent > llevarlo al [[{cliente}|Glosario#cliente-torrent]] > descargar, los magnets permiten hacer click en el magnet > descargar en el cliente.
 
-## Leecher
+## Leecher o Peer
 
 Persona que está descargando un archivo mediante el protocolo bitTorrent. Obtiene los archivos directamente de los seeders. La velocidad de descarga depende de la cantidad de seeders que haya y su velocidad de subida.
 
