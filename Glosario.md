@@ -71,7 +71,7 @@ Un archivo torrent contiene la información necesaria para descargar archivos po
 
 ## Magnet link
 
-Es lo mismo que un [[{archivo torrent}|]] pero en forma de link. En vez de descargar un archivo.torrent > llevarlo al [[{cliente}|Glosario#cliente-torrent]] > descargar, los magnets permiten hacer click en el magnet > descargar en el cliente.
+Es lo mismo que un [[{archivo torrent}|Glosario#torrent-archivo]] pero en forma de link. En vez de descargar un archivo.torrent > llevarlo al [[{cliente}|Glosario#cliente-torrent]] > descargar, los magnets permiten hacer click en el magnet > descargar en el cliente.
 
 ## Leecher
 
