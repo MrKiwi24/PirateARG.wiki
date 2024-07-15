@@ -109,6 +109,14 @@ Pieza de software cuyo fin es inutilizar el [[{DRM}|Glosario#drm]].
 
 Si un software está crackeado significa que es posible de utilizar de manera pirata.
 
+## Private y public trackers
+
+Los torrents no son mas que links. Esos links son muchos números, letras y símbolos que, puestos de una manera específica, apuntan a lo que se necesita de un archivo para poder compartirlo.
+
+Los private trackers son comunidades o páginas cerradas en las que se comparten torrents mucho antes de su salida al público. Hay varias razones por las cuales se hace esto. La mas importante es asegurarse de la veracidad de los archivos, una velocidad de bajada y cierta propagación del archivo en varias computadoras.
+
+Los public trackers son lo que la gran mayoría de gente usa sea archive.org, 1337x, kickass, etc. No hay seguridad de que los torrents que aparezcan ahí tengan buenos seeds.
+
 ## Repackers
 
 Los repackers son personas que se dedican a armar paquetes, llamados "repacks", que contienen lo que se quiere piratear + el [[{crack}|Glosario#crack]] para que el usuario final lo pueda usar de la manera mas sencilla posible.
