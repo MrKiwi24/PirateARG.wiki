@@ -65,6 +65,13 @@ Así que, una vez terminada la descarga de un torrent, por cortesía, quedate se
 
 Link a [Wikipedia](https://es.wikipedia.org/wiki/BitTorrent) para mas info e historia.
 
+## Torrent (archivo)
+
+Un archivo torrent contiene la información necesaria para descargar archivos por el protocolo bitTorrent. Piensenlo como una url (link) en forma de archivo. feisbuk.com no tiene todos los datos de feisbuk, solo una dirección a ellos.
+
+## Magnet link
+
+Es lo mismo que un [[{archivo torrent}|]] pero en forma de link. En vez de descargar un archivo.torrent > llevarlo al [[{cliente}|Glosario#cliente-torrent]] > descargar, los magnets permiten hacer click en el magnet > descargar en el cliente.
 
 ## Leecher
 
