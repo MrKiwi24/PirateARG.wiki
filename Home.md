@@ -11,6 +11,6 @@ Por eso mismo la wiki cuenta con un [[{glosario}|Glosario]].
 > 
 > **Los nombres de los juegos, empresas, productos, y cualquier cosa con posible Copyright están mal escritos a propósito.**
 
-Si te interesa la iniciativa y querés aportar o ayudar, te invito a leer la sección [[{cómo aportar al proyecto}|FAQs#copadísima-esta-idea-quiero-aportar-al-proyecto-cómo-puedo-hacer]] para obtener más información sobre cómo hacer. Dentro de esta misma sección también se encuentran métodos para sugerencias a la edición, redacción, o explicaciones.
+Si te interesa la iniciativa y querés aportar o ayudar, te invito a leer la sección [[{cómo aportar al proyecto}|FAQs#copadísima-esta-idea-quiero-aportar-al-proyecto-cómo-puedo-hacer]] para obtener más información sobre cómo hacerlo. Seguro que hasta alguien con 0 experiencia puede aportar algo.
 
 Los [[{FAQs}|FAQs]] (Frequently asked questions) también están disponibles para cualquiera al que les interese leer.
