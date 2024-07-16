@@ -1,27 +1,58 @@
 La X marca el lugar
 
 > [!NOTE]
-> A menos que un link tenga una bandera de México, todo el contenido acá es en inglés.
+> Todo el contenido está en inglés
+> - ⭐: Favoritos de la comunidad
+> - 🔽: Descarga Directa
+> - 🇹: Descarga por Torrents
+> - 🇲🇽: El contenido de la página está en latino (para series, películas, animé, etc)
 
 # Gaming
 <details>
 <summary>Acá vas a conseguir todo para lo' jueguito'</summary>
 
-## Torrents
-### Sin comprimir
-Archivos muy grandes pero con un tiempo de instalación menor.
-### Repacks
-Archivos comprimidos con un tiempo de instalación muy largo
-### Viejitos
-Abandonware. Juegos viejos.
+### Repacks sin comprimir
+Archivos muy grandes pero con un tiempo de instalación menor. Ideales para conexiones rápidas y estables.
 
-## Descarga Directa
-### Sin comprimir
-Archivos muy grandes pero con un tiempo de instalación menor.
-### Repacks
-Archivos comprimidos con un tiempo de instalación muy largo
+|Tags  | Link  | Notas
+|------|------------------------------------|------------|
+|⭐🇹 |[FreeGOGPCGames](https://freegogpcgames.com/)|
+|⭐🔽 |[SteamRIP](https://steamrip.com/)|
+|⭐🇹🔽|[GamePCFull](https://gamepcfull.com/)
+|🇹   |[TorrentGames](https://torrent-games.games/)|
+|🇹   |[Empress Biography](https://telegra.ph/empress-biography-07-15) |Solo juegos crackeados por EMPRESS
+|🇹🔽 |[Appnetica](https://appnetica.com/)| Página en ruso, la tienen que traducir
+|🔽 |[ATopGames](https://atopgames.com/)| 
+
+### Repacks comprimidos
+
+Archivos comprimidos pero con un tiempo de instalación mayor. Ideales para conexiones lentas o inestables.
+
+|Tags  | Link  | Notas
+|------|------------------------------------|------------|
+| ⭐🇹 |[DODI](https://dodi-repacks.site/)|
+| ⭐🇹 |[FitGirl](https://fitgirl-repacks.site/)|
+| ⭐🇹🔽 |[KaOsKrew](https://kaoskrew.org/)|
+| ⭐🇹 |[ByXatab](https://byxatab.com/)|Página en ruso, la tienen que traducir
+| ⭐🇹🔽 |[PiviGames](https://pivigames.blog/)|
+| ⭐🇹 |[Elamigos](https://elamigos.site/)| Usa Ctrl + F para buscar lo que te interesa
+|🇹|[Tiny Repacks](https://tiny-repacks.win/)|
+|🔽|[Digital Zone](https://god0654.github.io/DigitalZone/)|
+|🔽|[Japanese PC Compendium](https://japanesepccompendium.blogspot.com/)||
+
+
 ### Viejitos
-Abandonware. Juegos viejos.
+
+|Tags  | Link  | Notas
+|------|------------------------------------|------------|
+|⭐🔽|[MyAbandonware](https://www.myabandonware.com/)||
+|⭐🔽|[AbandonwareGames](https://abandonwaregames.net/)||
+|⭐🇹🔽|[OldGamesDownload](https://oldgamesdownload.com/)||
+|⭐🇹🔽|[Archive.org](https://archive.org/details/classicpcgames)||
+|🔽|[gnarly](https://rentry.org/gnarly_repacks)|La contraseña es: gnarly|
+|🔽|[MagiPack Games](https://www.magipack.games/)||
+|🔽|[The Collection Chamger](https://collectionchamber.blogspot.com/)||
+|🔽|[Windows 7 Games](https://win7games.com/)|Los juegos que venían instalados en Windows 7|
 
 ## Emulación
 
