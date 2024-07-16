@@ -124,3 +124,21 @@ Los repackers son personas que se dedican a armar paquetes, llamados "repacks", 
 El repack además de estar todo armado también puede estar MUY comprimido. Esto logra que personas con baja velocidad de internet estén menos tiempo descargando. A cambio, los tiempos de instalación son mucho mas largos por la descompresión necesaria.
 
 Hay repackers que NO comprimen. Esto logra el efecto contrario. Archivos de descarga muy grandes, pero velocidad de instalación rápidos. Si tenés un internet rápido (100Mbps o más) estas opciones te suelen convenir mas que las comprimidas.
+
+# Redes
+
+##DNS
+
+El **D**omain **N**ame **S**ystem es como las páginas amarillas, pero para tu navegador. En vez de tener que memorizarte una dirección IP para poder entrar a feisbuk, el DNS permite que escribas feisbuk.com y que tu navegador pueda llegar a la dirección correcta.
+
+Los [[{ISP}|]] están atados a las leyes de su país, por lo que los DNS que ellos te dan pueden bloquearte acceso a ciertas páginas web.
+
+Para evitar problemas de restricciones es recomendable que cambies a alguno de los siguientes:
+
+- Cloudfare (1.1.1.1)
+- Mullvad (194.242.2.4)
+- dns0.eu (193.110.81.0)
+
+[Guía para cambiar DNS en Windows](https://www.xataka.com/basics/como-cambiar-o-configurar-los-dns-en-windows-10)
+
+##VPN
