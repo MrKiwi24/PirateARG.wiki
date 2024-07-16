@@ -127,7 +127,7 @@ Hay repackers que NO comprimen. Esto logra el efecto contrario. Archivos de desc
 
 # Redes
 
-##DNS
+## DNS
 
 El **D**omain **N**ame **S**ystem es como las páginas amarillas, pero para tu navegador. En vez de tener que memorizarte una dirección IP para poder entrar a feisbuk, el DNS permite que escribas feisbuk.com y que tu navegador pueda llegar a la dirección correcta.
 
@@ -141,4 +141,4 @@ Para evitar problemas de restricciones es recomendable que cambies a alguno de l
 
 [Guía para cambiar DNS en Windows](https://www.xataka.com/basics/como-cambiar-o-configurar-los-dns-en-windows-10)
 
-##VPN
+## VPN
