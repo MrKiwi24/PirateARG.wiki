@@ -39,6 +39,10 @@ La X marca el lugar
 
 # Música
 
+<details>
+<summary> No solo música como tal. Si no también plugins, addons y software de producción de música.</summary>
+</details>
+
 # Lectura general
 
 <details>
