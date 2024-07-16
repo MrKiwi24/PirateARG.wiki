@@ -131,7 +131,7 @@ Hay repackers que NO comprimen. Esto logra el efecto contrario. Archivos de desc
 
 El **D**omain **N**ame **S**ystem (Sistema de nombre de dominios) es como las páginas amarillas, pero para tu navegador. En vez de tener que memorizarte una dirección IP para poder entrar a feisbuk, el DNS permite que escribas feisbuk.com y que tu navegador pueda llegar a la dirección correcta.
 
-Los [[{ISP}|]] están atados a las leyes de su país, por lo que los DNS que ellos te dan pueden bloquearte acceso a ciertas páginas web.
+Los [[{ISP}|Glosario#isp]] están atados a las leyes de su país, por lo que los DNS que ellos te dan pueden bloquearte acceso a ciertas páginas web.
 
 Para evitar problemas de restricciones es recomendable que cambies a alguno de los siguientes:
 
@@ -151,7 +151,7 @@ Una **V**irtual **P**rivate **N**etwork (red virtual privada), explicada de brut
 
 Entonces vos entrás a feisbuk.com desde Argentina, pero tu VPN manda esa conexión a su servidor, que pasa por EEUU, luego por España y por último a Albania, por lo que feisbuk.com detecta que estás y que sos de Albania.
 
-Esto, depende de tu preocupación legal, te puede interesar porque ni siquiera tu [[{ISP}|]] sabe que estás haciendo esos saltos.
+Esto, depende de tu preocupación legal, te puede interesar porque ni siquiera tu [[{ISP}|Glosario#isp]] sabe que estás haciendo esos saltos.
 
 Recomendaciones de las comunidades:
 
