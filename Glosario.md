@@ -129,7 +129,7 @@ Hay repackers que NO comprimen. Esto logra el efecto contrario. Archivos de desc
 
 ## DNS
 
-El **D**omain **N**ame **S**ystem es como las páginas amarillas, pero para tu navegador. En vez de tener que memorizarte una dirección IP para poder entrar a feisbuk, el DNS permite que escribas feisbuk.com y que tu navegador pueda llegar a la dirección correcta.
+El **D**omain **N**ame **S**ystem (Sistema de nombre de dominios) es como las páginas amarillas, pero para tu navegador. En vez de tener que memorizarte una dirección IP para poder entrar a feisbuk, el DNS permite que escribas feisbuk.com y que tu navegador pueda llegar a la dirección correcta.
 
 Los [[{ISP}|]] están atados a las leyes de su país, por lo que los DNS que ellos te dan pueden bloquearte acceso a ciertas páginas web.
 
@@ -141,4 +141,19 @@ Para evitar problemas de restricciones es recomendable que cambies a alguno de l
 
 [Guía para cambiar DNS en Windows](https://www.xataka.com/basics/como-cambiar-o-configurar-los-dns-en-windows-10)
 
+## ISP
+
+**I**nternet **S**ervice **P**rovider (proveedor del servicio de internet). La empresa que contrataste para tener internet.
+
 ## VPN
+
+Una **V**irtual **P**rivate **N**etwork (red virtual privada), explicada de bruta manera, permite que vos desde tu PC mandes datos a un servidor central o redes de computadoras, para que el dominio al que quieras acceder no sepa tu verdadera IP.
+
+Entonces vos entrás a feisbuk.com desde Argentina, pero tu VPN manda esa conexión a su servidor, que pasa por EEUU, luego por España y por último a Albania, por lo que feisbuk.com detecta que estás y que sos de Albania.
+
+Esto, depende de tu preocupación legal, te puede interesar porque ni siquiera tu [[{ISP}|]] sabe que estás haciendo esos saltos.
+
+Recomendaciones de las comunidades:
+
+- [Mullvad](https://mullvad.net/en) tiene un historial de no dar datos de sus usuarios, [ni siquiera al FBI](https://mullvad.net/es/help/how-we-handle-government-requests-user-data) ya que no guardan datos.
+- [ProtonVPN](https://protonvpn.com/), misma historia que Mullvad. No guardan datos de sus usuarios.
