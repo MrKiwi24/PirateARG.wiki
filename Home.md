@@ -7,7 +7,7 @@ Esta wiki y el subreddit empezaron en mí cabeza como un simple recopilatorio de
 Por eso mismo la wiki cuenta con un [[{glosario}|Glosario]].
 
 >[!IMPORTANT]
-> **Los links encerrados entre {corchetes} te van a llevar a otra sección de la wiki. Los links normales son links externos.**
+> **Los links encerrados entre {corchetes} te van a llevar a otra sección de la wiki. Los links normales son externos.**
 > 
 > **Los nombres de los juegos, empresas, productos, y cualquier cosa con posible Copyright están mal escritos a propósito.**
 
