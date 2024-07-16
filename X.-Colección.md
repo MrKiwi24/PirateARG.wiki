@@ -8,14 +8,20 @@ La X marca el lugar
 <summary>Acá vas a conseguir todo para lo' jueguito'</summary>
 
 ## Torrents
-### Non-repacked
+### Sin comprimir
+Archivos muy grandes pero con un tiempo de instalación menor.
 ### Repacks
+Archivos comprimidos con un tiempo de instalación muy largo
 ### Viejitos
+Abandonware. Juegos viejos.
 
 ## Descarga Directa
-### Non-repacked
+### Sin comprimir
+Archivos muy grandes pero con un tiempo de instalación menor.
 ### Repacks
+Archivos comprimidos con un tiempo de instalación muy largo
 ### Viejitos
+Abandonware. Juegos viejos.
 
 ## Emulación
 
