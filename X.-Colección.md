@@ -42,6 +42,8 @@ Archivos comprimidos pero con un tiempo de instalación mayor. Ideales para cone
 
 ### Viejitos
 
+Juegos viejos (~2010 para atrás). Mayormente abandonware.
+
 |Tags  | Link  | Notas
 |------|------------------------------------|------------|
 |⭐🔽|[MyAbandonware](https://www.myabandonware.com/)||
@@ -50,7 +52,7 @@ Archivos comprimidos pero con un tiempo de instalación mayor. Ideales para cone
 |⭐🇹🔽|[Archive.org](https://archive.org/details/classicpcgames)||
 |🔽|[gnarly](https://rentry.org/gnarly_repacks)|La contraseña es: gnarly|
 |🔽|[MagiPack Games](https://www.magipack.games/)||
-|🔽|[The Collection Chamger](https://collectionchamber.blogspot.com/)||
+|🔽|[The Collection Chamber](https://collectionchamber.blogspot.com/)||
 |🔽|[Japanese PC Compendium](https://japanesepccompendium.blogspot.com/)||
 |🔽|[Windows 7 Games](https://win7games.com/)|Los juegos que venían instalados en Windows 7|
 
