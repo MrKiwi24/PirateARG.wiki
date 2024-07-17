@@ -19,7 +19,7 @@ Archivos muy grandes pero con un tiempo de instalación menor. Ideales para cone
 |⭐🇹 |[FreeGOGPCGames](https://freegogpcgames.com/)|
 |⭐🔽 |[SteamRIP](https://steamrip.com/)|
 |⭐🇹🔽|[GamePCFull](https://gamepcfull.com/)
-|🇹   |[TorrentGames](https://torrent-games.games/)|
+|🇹   |[TorrentGames](https://torrent-games.games/)|Página en ruso, la tienen que traducir|
 |🇹   |[Empress Biography](https://telegra.ph/empress-biography-07-15) |Solo juegos crackeados por EMPRESS
 |🇹🔽 |[Appnetica](https://appnetica.com/)| Página en ruso, la tienen que traducir
 |🔽 |[ATopGames](https://atopgames.com/)| 
