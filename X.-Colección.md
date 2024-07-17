@@ -56,10 +56,10 @@ Juegos viejos (~2010 para atrás). Mayormente abandonware.
 |🔽|[Japanese PC Compendium](https://japanesepccompendium.blogspot.com/)||
 |🔽|[Windows 7 Games](https://win7games.com/)|Los juegos que venían instalados en Windows 7|
 
-## Emulación
+### Emulación
 
-## Emuladores
-## ROMs
+#### Emuladores
+#### ROMs
 
 </details>
 
