@@ -38,7 +38,6 @@ Archivos comprimidos pero con un tiempo de instalación mayor. Ideales para cone
 | ⭐🇹 |[Elamigos](https://elamigos.site/)| Usa Ctrl + F para buscar lo que te interesa
 |🇹|[Tiny Repacks](https://tiny-repacks.win/)|
 |🔽|[Digital Zone](https://god0654.github.io/DigitalZone/)|
-|🔽|[Japanese PC Compendium](https://japanesepccompendium.blogspot.com/)||
 
 
 ### Viejitos
@@ -52,6 +51,7 @@ Archivos comprimidos pero con un tiempo de instalación mayor. Ideales para cone
 |🔽|[gnarly](https://rentry.org/gnarly_repacks)|La contraseña es: gnarly|
 |🔽|[MagiPack Games](https://www.magipack.games/)||
 |🔽|[The Collection Chamger](https://collectionchamber.blogspot.com/)||
+|🔽|[Japanese PC Compendium](https://japanesepccompendium.blogspot.com/)||
 |🔽|[Windows 7 Games](https://win7games.com/)|Los juegos que venían instalados en Windows 7|
 
 ## Emulación
